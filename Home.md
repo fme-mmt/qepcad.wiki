@@ -10,8 +10,8 @@
 ## Next session (28/9)
 
 * Have a detailed understanding of the CAD steps:
-    - Projection (Enric, Aina)
-    - Extension (Ferran, Raquel)
+    1. Projection (Enric, Aina)
+    2. Extension (Ferran, Raquel)
 
 ## Past goals
 
