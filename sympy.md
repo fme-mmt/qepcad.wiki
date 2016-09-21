@@ -1,6 +1,9 @@
-# Tutorial
+# Documentation
 
-http://docs.sympy.org/latest/tutorial/index.html
+* [Tutorial](http://docs.sympy.org/latest/tutorial/index.html)
+
+
+* [Module for polynomial manipulation](http://docs.sympy.org/latest/modules/polys/index.html)
 
 
 
