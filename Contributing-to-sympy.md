@@ -1,6 +1,6 @@
 https://github.com/sympy/sympy/wiki/introduction-to-contributing
 
-From the interaction with `sympy` developers group:
+From the interaction with `sympy` developers group (at https://groups.google.com/forum/#!topic/sympy/p-PcoCJMiN0):
 
 * Use Python 3.5. CI will take care of 2.7 compatibility.
 
