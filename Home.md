@@ -7,8 +7,13 @@
 * [ISSAC 2004 Tutorial: Cylindrical Algebraic Decomposition](https://www.usna.edu/Users/cs/wcbrown/research/ISSAC04/Tutorial.html)
 
 
-## Next session (21/9)
+## Next session (28/9)
 
-* Have *Python* (and maybe *ipython*) with `sympy` installed on your own computer.
+* Have a detailed understanding of the CAD steps:
+    - Projection (Enric, Aina)
+    - Extension (Ferran, Raquel)
 
+## Past goals
+
+* Have *Python* (and maybe *ipython*) with `sympy` installed on your own computer. It must be *python 3*!
 
