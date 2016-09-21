@@ -1,0 +1,1 @@
+https://github.com/sympy/sympy/wiki/introduction-to-contributing
