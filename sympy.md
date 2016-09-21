@@ -3,7 +3,7 @@
 * [Tutorial](http://docs.sympy.org/latest/tutorial/index.html)
 
 
-* [Module for polynomial manipulation](http://docs.sympy.org/latest/modules/polys/index.html)
+* [Module for polynomial manipulation](http://docs.sympy.org/latest/modules/polys/index.html) (Look at the part *Testing if polynomials have common zeros*)
 
 
 
