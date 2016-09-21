@@ -1,3 +1,11 @@
+# Tutorial
+
+http://docs.sympy.org/latest/tutorial/index.html
+
+
+
+# Contributing 
+
 https://github.com/sympy/sympy/wiki/introduction-to-contributing
 
 From the interaction with `sympy` developers group (at https://groups.google.com/forum/#!topic/sympy/p-PcoCJMiN0):
