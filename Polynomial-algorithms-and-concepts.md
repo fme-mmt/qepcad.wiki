@@ -6,3 +6,5 @@
 # Concepts
 
 * [Monomial order](https://en.wikipedia.org/wiki/Monomial_order)
+
+* [Subresultant](http://mathworld.wolfram.com/Subresultant.html) (see also https://en.wikipedia.org/wiki/Polynomial_greatest_common_divisor#Subresultants)
