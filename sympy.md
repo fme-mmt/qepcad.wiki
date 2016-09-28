@@ -5,6 +5,8 @@
 
 * [Module for polynomial manipulation](http://docs.sympy.org/latest/modules/polys/index.html) (Look at the part *Testing if polynomials have common zeros*)
 
+* [Sets](http://docs.sympy.org/latest/modules/sets.html)
+
 
 
 # Contributing 
