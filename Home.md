@@ -14,7 +14,8 @@
 * Skeleton for `stack` and `cell` classes; 
    - For `cell`: `.dimension`,  `.contains` (a point), `.sample` (give a sample point inside the cell)
 
-   - For `stack`: `.dimension` (max of cell dimensions), `len` (how many cells)
+   - For `stack`: `.dimension` (max of cell dimensions), `len` (how many cells), `get_cell(i)`
+(with `i` the index)
 
 
 * Write tests (use *doctest*);
