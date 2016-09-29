@@ -7,13 +7,20 @@
 * [ISSAC 2004 Tutorial: Cylindrical Algebraic Decomposition](https://www.usna.edu/Users/cs/wcbrown/research/ISSAC04/Tutorial.html)
 
 
-## Next session (28/9)
+## Next session (5/10)
+
+* Convert a multivariate polynomial into a univariate with polynomial coefficients;
+
+* Skeleton for `stack` and `cell` classes; 
+
+* Write tests (use *doctest*);
+
+
+
+## Past goals
 
 * Have a detailed understanding of the CAD steps:
     1. Projection (Enric, Aina)
     2. Extension (Ferran, Raquel)
 
-## Past goals
-
 * Have *Python* (and maybe *ipython*) with `sympy` installed on your own computer. It must be *python 3*!
-
