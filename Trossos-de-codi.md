@@ -12,6 +12,7 @@ Compute subresultant PRS of f and g.
 Tot lo de *reduct* i *Reducta* és fàcil de programar. Bàsicament, és fer `F - LT(F, order = None)`
 
 * `all_roots(f, multiple=True, radicals=True)` [source]
+
 Return a list of real and complex roots with multiplicities.
 
 * `all_coeffs(f)` [source]
@@ -31,3 +32,6 @@ Construct polynomials from expressions.
 
 * `sympy.polys.polytools.degree(f, *gens, **args)` [source]
 Return the degree of f in the given variable.
+
+* p = sympy.poly(x*y**2 + 2*z); p.gens
+Construct a polynomial from expression and get its variables.
