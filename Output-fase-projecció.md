@@ -1,1 +1,1 @@
-Una 'list' que a cada posició té un 'set' de 'polinomis' (polinomis del SymPy, que són símbols, no funcions).
+Una 'list' que a cada posició té un 'set' de 'poly' (polinomis del SymPy, que són símbols, no funcions).
