@@ -35,3 +35,6 @@ Return the degree of f in the given variable.
 
 * p = sympy.poly(x*y**2 + 2*z); p.gens
 Construct a polynomial from expression and get its variables.
+
+
+El sympy proporciona la classe [AlgebraicNumber](http://docs.sympy.org/dev/modules/polys/reference.html#sympy.polys.numberfields.AlgebraicNumber) per representar nombres algebraics.
