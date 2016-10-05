@@ -31,4 +31,3 @@ Construct polynomials from expressions.
 
 * `sympy.polys.polytools.degree(f, *gens, **args)` [source]
 Return the degree of f in the given variable.
-
