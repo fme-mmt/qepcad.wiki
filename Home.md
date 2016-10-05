@@ -7,7 +7,11 @@
 * [ISSAC 2004 Tutorial: Cylindrical Algebraic Decomposition](https://www.usna.edu/Users/cs/wcbrown/research/ISSAC04/Tutorial.html)
 
 
-## Next session (5/10)
+## Next session (12/10)
+
+
+
+## Past goals
 
 * Convert a multivariate polynomial into a univariate with polynomial coefficients;
 
@@ -20,9 +24,6 @@
 
 * Write tests (use *doctest*);
 
-
-
-## Past goals
 
 * Have a detailed understanding of the CAD steps:
     1. Projection (Enric, Aina)
