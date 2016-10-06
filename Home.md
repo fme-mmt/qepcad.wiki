@@ -7,7 +7,9 @@
 * [ISSAC 2004 Tutorial: Cylindrical Algebraic Decomposition](https://www.usna.edu/Users/cs/wcbrown/research/ISSAC04/Tutorial.html)
 
 
-## Next session (12/10)
+## Next session (19/10)
+
+* Have a working minimal prototype (`lifting`, `projection`)
 
 
 
