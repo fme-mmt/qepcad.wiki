@@ -1,0 +1,1 @@
+[Resultants and Subresultants: Univariate vs. Multivariate Case](https://atlas.mat.ub.edu/personals/dandrea/jan31.pdf)
