@@ -6,8 +6,8 @@
 
 -----------
 
-* Revisar los estándares de python
+* Revisar los estándares de python - > Hecho
 * (Raquel)Mirar por que no me funciona el ejemplo grande
-* Hacer un test 3D sencillito y comprobar que funcione (Raquel)
+* Hacer un test 3D sencillito y comprobar que funcione (Raquel)- > Hecho
 * Aprender álgebra (Ferran)
 * (Mirar la diferencia entre los dos códigos)
