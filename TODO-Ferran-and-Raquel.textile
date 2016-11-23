@@ -11,3 +11,4 @@
 * Hacer un test 3D sencillito y comprobar que funcione (Raquel)- > Hecho
 * Aprender álgebra (Ferran)
 * (Mirar la diferencia entre los dos códigos)
+* Automatizar los test que ya funcionan.
