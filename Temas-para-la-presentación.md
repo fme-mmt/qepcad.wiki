@@ -1,5 +1,7 @@
 **Importante:**
 
+* LUNES POR LA MAÑANA FECHA LÍMITE
+
 * Estar pendientes del mail, lo usaremos para hablar el tema de la presentación.
 * Falta juntar el código.
 * Usaremos overleaf (Insertar enlace aquí)
