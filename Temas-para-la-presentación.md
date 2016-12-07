@@ -13,3 +13,4 @@
 * Explicar los problemas/retos que nos hemos encontrado.
 * Mostrar los resultados teóricos necesarios (el de los subresultants del libro y los teoremas del artículo)
 * Comentar las herramientas que hemos usado.
+* Aquí está el enlace de overleaf (es el del correo que ha mandado Aina): https://www.overleaf.com/7356552sfmwnsfwtgzp
