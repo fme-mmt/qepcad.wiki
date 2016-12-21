@@ -8,3 +8,6 @@
 * [Monomial order](https://en.wikipedia.org/wiki/Monomial_order)
 
 * [Subresultant](http://mathworld.wolfram.com/Subresultant.html) (see also https://en.wikipedia.org/wiki/Polynomial_greatest_common_divisor#Subresultants)
+
+
+* [Univariate real root isolation in an extension field and applications](http://www-polsys.lip6.fr/~elias/files/st-arxiv-rsef-j-11.pdf)
