@@ -11,3 +11,5 @@
 
 
 * [Univariate real root isolation in an extension field and applications](http://www-polsys.lip6.fr/~elias/files/st-arxiv-rsef-j-11.pdf)
+
+* A deterministic algorithm for isolating real roots of a real polynomial
